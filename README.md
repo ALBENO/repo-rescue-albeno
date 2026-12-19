@@ -1,35 +1,39 @@
-Notices App
+# Notices App
 
 A simple web application for displaying notices.
 
-Tech Stack
+## Tech Stack
 
-Node.js
+- Node.js
+- JavaScript
+- HTML and CSS
 
-JavaScript
+## Getting Started
 
-HTML and CSS
+### Prerequisites
 
-Getting Started
+Install [Node.js](https://nodejs.org/) (npm is included).
 
-Prerequisites
-
-Install Node.js and npm.
-
-Installation
+### Installation
 
 Clone the repository and install dependencies:
 
+```bash
+git clone <repository-url>
+cd <repository-folder>
 npm install
+```
 
-Run the application
+### Run the application
 
+```bash
 npm start
+```
 
-The application will be available at:
+The application will be available at <http://localhost:3000/notices>.
 
-http://localhost:3000/notices
+### Run tests
 
-Run tests
-
+```bash
 npm test
+```
